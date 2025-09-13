@@ -1,0 +1,13 @@
+:PROPERTIES:
+:ID:       0a89920f-68bf-425c-8153-6b520f793905
+:END:
+#+title: Juan Soto
+#+filetags: :player:
+
+:PROPERTIES:
+:position: RF
+:bats: Left
+:throws: Left
+:birthdate: 1998-10-25
+:team: [[id:team-mets]]
+:END:
